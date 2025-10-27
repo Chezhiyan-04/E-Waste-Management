@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #407BFF, #5aa1ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Main container */
+  .login-wrapper {
+    background: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    border-radius: 20px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    width: 900px;
+    max-width: 95%;
+    padding: 40px; /* spacing inside wrapper */
+    gap: 60px; /* 🌟 more space between user and admin boxes */
+  }
+  
+  /* Both boxes */
+  .login-box {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* User Login Section */
+  .user-box {
+    background-color: #ffffff;
+  }
+  
+  /* Admin Login Section */
+  .admin-box {
+    background-color: #5386dd;
+    border-left: 3px solid #3f6fcf;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #384a64;
+    margin-bottom: 25px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+  }
+  
+  .btn {
+    background: #0c4cd6;
+    color: #fff;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #3567d3;
+  }
+  
+  .register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+  }
+  
+  .register-link a {
+    color: #2663e9;
+    text-decoration: none;
+  }
+  
+  .divider {
+    display: none; /* divider not needed since we use gap */
+  }
+  
+  /* Responsive Mode */
+  @media (max-width: 768px) {
+    .login-wrapper {
+      flex-direction: column;
+      gap: 25px;
+      padding: 25px;
+    }
+  }
+  
